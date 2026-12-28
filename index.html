@@ -3,119 +3,146 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mock Studio: Structured Practice and Interview Prep</title>
-  <meta name="description" content="Mock Studio helps software developers run timed mock sessions, review concrete feedback, and prepare for technical interviews without distractions.">
+  <title>MOCK STUDIO // Wearable Placement &amp; Print Export</title>
+  <meta name="description" content="Place graphics on shirts and wearables, inspect print zones, and download print-ready artwork files.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="brand">
-        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <rect width="32" height="32" rx="4" fill="#0F172A"/>
-          <path d="M8 23V9H11.5L16 17.5L20.5 9H24V23H20.8V14.2L17.2 21H14.8L11.2 14.2V23H8Z" fill="#FFFFFF"/>
-        </svg>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <img src="favicon.svg" alt="Mock Studio mark">
         <span>Mock Studio</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#workflow">Workflow</a>
-        <a href="#specs">Details</a>
-        <a href="#contact" class="btn btn-primary btn-sm">Start Session</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Index</a>
+        <a href="designer.html">Designer</a>
+        <a href="order.html">Order</a>
+        <a href="payment.html">Payment</a>
+        <a href="login.html">Login</a>
       </nav>
-    </div>
-  </header>
+      <a class="top-cta" href="designer.html">Open Canvas</a>
+    </header>
 
-  <main>
-    <section class="hero">
-      <div class="container hero-inner">
-        <div class="eyebrow">Technical Practice Workspace</div>
-        <h1>Structured mock sessions built for real interview conditions.</h1>
-        <p>Run timed coding and system design rounds, track where you lose time, and review plain-text notes after every session. Built to be fast, readable, and free of clutter.</p>
-        <div class="hero-actions">
-          <a href="#contact" class="btn btn-primary">Request Early Access</a>
-          <a href="#workflow" class="btn btn-secondary">See How It Works</a>
+    <main>
+      <section class="hero">
+        <div class="hero-main">
+          <div class="kicker">REPO: codebyatharv/Mock-studio // WEARABLE PRINT PIPELINE</div>
+          <h1>Put art on shirts. Download the print file.</h1>
+          <p class="hero-copy">
+            Mock Studio is a direct placement and production workspace for tees, hoodies, caps, and
+            other wearables. Position your graphic inside the garment safe box, verify scale, and
+            export the artwork file for screen or DTG printing.
+          </p>
+          <div class="actions">
+            <a class="btn btn-dark" href="designer.html">Launch Designer</a>
+            <a class="btn" href="order.html">Queue Print Order</a>
+          </div>
         </div>
-      </div>
-    </section>
 
-    <section id="workflow" class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <h2>Three-step practice loop</h2>
-          <p>Every session follows a predictable structure so you spend time solving problems instead of configuring tools.</p>
-        </div>
-        <div class="grid-3">
-          <div class="card">
-            <div class="card-num">01</div>
-            <h3>Set the scope</h3>
-            <p>Choose the problem category, duration, and evaluation criteria before the timer starts. No bloated setup screens.</p>
-          </div>
-          <div class="card">
-            <div class="card-num">02</div>
-            <h3>Execute under time</h3>
-            <p>Work inside a distraction-free workspace with a visible clock, scratchpad notes, and straightforward prompt requirements.</p>
-          </div>
-          <div class="card">
-            <div class="card-num">03</div>
-            <h3>Review the gaps</h3>
-            <p>Log edge cases missed, complexity trade-offs, and exact follow-up items to revisit before your next session.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+        <aside class="hero-side">
+          <div class="hero-side-head">Active Repository Routes</div>
+          <table class="route-table">
+            <tbody>
+              <tr>
+                <td><a href="designer.html">designer.html</a></td>
+                <td>Placement canvas &amp; artwork export</td>
+              </tr>
+              <tr>
+                <td><a href="order.html">order.html</a></td>
+                <td>Garment blanks, sizes, quantities</td>
+              </tr>
+              <tr>
+                <td><a href="payment.html">payment.html</a></td>
+                <td>Checkout &amp; billing confirmation</td>
+              </tr>
+              <tr>
+                <td><a href="login.html">login.html</a></td>
+                <td>Account &amp; saved print jobs</td>
+              </tr>
+            </tbody>
+          </table>
+        </aside>
+      </section>
 
-    <section id="specs" class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Project details</h2>
-          <p>Plain specifications for the current build of Mock Studio.</p>
+      <section>
+        <div class="sec-head">
+          <h2>Garment &amp; Print Zones</h2>
+          <span>04 Supported Surfaces</span>
         </div>
-        <div class="spec-list">
-          <div class="spec-row">
-            <div class="spec-label">Current status</div>
-            <div class="spec-value">Active development. Core static frontend deployed on GitHub Pages.</div>
-          </div>
-          <div class="spec-row">
-            <div class="spec-label">Performance</div>
-            <div class="spec-value">Zero heavy JavaScript frameworks, zero third-party trackers, and instant page load.</div>
-          </div>
-          <div class="spec-row">
-            <div class="spec-label">Privacy posture</div>
-            <div class="spec-value">No cookies, no ad scripts, and no unnecessary data collection on the landing page.</div>
-          </div>
-          <div class="spec-row">
-            <div class="spec-label">Source & maintenance</div>
-            <div class="spec-value">Built and maintained by Atharva Todkar. Updates are shipped directly through the Mock Studio repository.</div>
-          </div>
+        <div class="grid-4">
+          <article class="cell">
+            <div class="cell-num">ZONE 01</div>
+            <h3>Front Chest</h3>
+            <p>Standard tee and heavyweight shirt placements: left pocket box or full centered chest.</p>
+          </article>
+          <article class="cell">
+            <div class="cell-num">ZONE 02</div>
+            <h3>Full Back</h3>
+            <p>Large-format poster layouts with collar clearance and seam-safe outer margins.</p>
+          </article>
+          <article class="cell">
+            <div class="cell-num">ZONE 03</div>
+            <h3>Sleeve &amp; Cuff</h3>
+            <p>Vertical type runs and small marks sized for left or right sleeve runs.</p>
+          </article>
+          <article class="cell">
+            <div class="cell-num">ZONE 04</div>
+            <h3>Other Wearables</h3>
+            <p>Hoodies, zip shells, totes, and caps mapped to dedicated print templates.</p>
+          </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="contact" class="section">
-      <div class="container">
-        <div class="cta-box">
-          <div>
-            <h2>Try Mock Studio as features ship</h2>
-            <p>Have feedback on the workflow or want to test the next build? Send a direct message.</p>
-          </div>
-          <a href="mailto:hello@yourdomain.com?subject=Mock%20Studio%20Access" class="btn btn-light">Email the Builder</a>
+      <section>
+        <div class="sec-head">
+          <h2>Export &amp; Press Checks</h2>
+          <span>Before You Print</span>
         </div>
-      </div>
-    </section>
-  </main>
+        <div class="grid-2">
+          <article class="cell">
+            <div class="cell-num">FILE 01</div>
+            <h3>Downloadable Print Asset</h3>
+            <p>Export the standalone artwork layer directly so your printer receives the graphic, not a garment mockup screenshot.</p>
+          </article>
+          <article class="cell">
+            <div class="cell-num">FILE 02</div>
+            <h3>Dimensions &amp; Scale Lock</h3>
+            <p>Keep width and height locked against garment chest blocks so small text does not break on press.</p>
+          </article>
+          <article class="cell">
+            <div class="cell-num">FILE 03</div>
+            <h3>Garment Contrast Check</h3>
+            <p>Test dark and light blanks inside <code>designer.html</code> before moving to <code>order.html</code>.</p>
+          </article>
+          <article class="cell">
+            <div class="cell-num">FILE 04</div>
+            <h3>Handoff to Checkout</h3>
+            <p>Carry your garment SKU, size breakdown, and print file reference into <code>payment.html</code>.</p>
+          </article>
+        </div>
+      </section>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>&copy; 2026 Mock Studio. Built by Atharva Todkar.</div>
-      <div class="footer-links">
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms and Conditions</a>
+      <section class="export-bar">
+        <div>
+          <h2>Ready to test a shirt layout?</h2>
+          <p>Drop your artwork into <code>designer.html</code>, download the print file, or move straight to <code>order.html</code>.</p>
+        </div>
+        <a class="btn" href="designer.html">Go to designer.html</a>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div>MOCK STUDIO // ATHARVA TODKAR</div>
+      <div class="foot-links">
+        <a href="designer.html">designer.html</a>
+        <a href="order.html">order.html</a>
+        <a href="payment.html">payment.html</a>
+        <a href="login.html">login.html</a>
         <a href="https://github.com/codebyatharv/Mock-studio" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
-    </div>
-  </footer>
-
+    </footer>
+  </div>
 </body>
 </html>
