@@ -4,143 +4,57 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MOCK STUDIO // Wearable Placement &amp; Print Export</title>
-  <meta name="description" content="Place graphics on shirts and wearables, inspect print zones, and download print-ready artwork files.">
   <link rel="icon" type="image/svg+xml" href="icon.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="wrap">
     <header class="topbar">
-      <a class="brand" href="index.html">
-        <img src="icon.svg" alt="Mock Studio mark">
-        <span>Mock Studio</span>
-      </a>
-      <nav class="nav" aria-label="Primary">
+      <a class="brand" href="index.html"><img src="icon.svg" alt="Mock Studio"><span>Mock Studio</span></a>
+      <nav class="nav">
         <a href="index.html" aria-current="page">Index</a>
         <a href="designer.html">Designer</a>
         <a href="order.html">Order</a>
         <a href="payment.html">Payment</a>
         <a href="login.html">Login</a>
       </nav>
-      <a class="top-cta" href="designer.html">Open Canvas</a>
+      <div class="top-right"><a class="btn btn-signal btn-sm" href="designer.html">Open Canvas</a></div>
     </header>
-
     <main>
       <section class="hero">
         <div class="hero-main">
-          <div class="kicker">REPO: codebyatharv/Mock-studio // WEARABLE PRINT PIPELINE</div>
-          <h1>Put art on shirts. Download the print file.</h1>
-          <p class="hero-copy">
-            Mock Studio is a direct placement and production workspace for tees, hoodies, caps, and
-            other wearables. Position your graphic inside the garment safe box, verify scale, and
-            export the artwork file for screen or DTG printing.
-          </p>
+          <div class="kicker mono">codebyatharv/Mock-studio // wearable print pipeline</div>
+          <h1>Place graphics on shirts. Export the print file.</h1>
+          <p class="hero-copy">Position designs across front and back garment panels, download the print-ready artwork file, or queue a wearable run through order and payment.</p>
           <div class="actions">
-            <a class="btn btn-dark" href="designer.html">Launch Designer</a>
-            <a class="btn" href="order.html">Queue Print Order</a>
+            <a class="btn btn-dark" href="designer.html">Open Designer</a>
+            <a class="btn" href="login.html">Sign In</a>
           </div>
         </div>
-
-        <aside class="hero-side">
-          <div class="hero-side-head">Active Repository Routes</div>
-          <table class="route-table">
-            <tbody>
-              <tr>
-                <td><a href="designer.html">designer.html</a></td>
-                <td>Placement canvas &amp; artwork export</td>
-              </tr>
-              <tr>
-                <td><a href="order.html">order.html</a></td>
-                <td>Garment blanks, sizes, quantities</td>
-              </tr>
-              <tr>
-                <td><a href="payment.html">payment.html</a></td>
-                <td>Checkout &amp; billing confirmation</td>
-              </tr>
-              <tr>
-                <td><a href="login.html">login.html</a></td>
-                <td>Account &amp; saved print jobs</td>
-              </tr>
-            </tbody>
-          </table>
-        </aside>
+        <table class="route-table">
+          <tbody>
+            <tr><td><a href="designer.html">designer.html</a></td><td>Garment canvas, text, PNG/SVG print export</td></tr>
+            <tr><td><a href="order.html">order.html</a></td><td>Order confirmation, timeline, receipt print</td></tr>
+            <tr><td><a href="payment.html">payment.html</a></td><td>UPI QR checkout and buyer record</td></tr>
+            <tr><td><a href="login.html">login.html</a></td><td>Local session gate and account signup</td></tr>
+          </tbody>
+        </table>
       </section>
-
-      <section>
-        <div class="sec-head">
-          <h2>Garment &amp; Print Zones</h2>
-          <span>04 Supported Surfaces</span>
-        </div>
-        <div class="grid-4">
-          <article class="cell">
-            <div class="cell-num">ZONE 01</div>
-            <h3>Front Chest</h3>
-            <p>Standard tee and heavyweight shirt placements: left pocket box or full centered chest.</p>
-          </article>
-          <article class="cell">
-            <div class="cell-num">ZONE 02</div>
-            <h3>Full Back</h3>
-            <p>Large-format poster layouts with collar clearance and seam-safe outer margins.</p>
-          </article>
-          <article class="cell">
-            <div class="cell-num">ZONE 03</div>
-            <h3>Sleeve &amp; Cuff</h3>
-            <p>Vertical type runs and small marks sized for left or right sleeve runs.</p>
-          </article>
-          <article class="cell">
-            <div class="cell-num">ZONE 04</div>
-            <h3>Other Wearables</h3>
-            <p>Hoodies, zip shells, totes, and caps mapped to dedicated print templates.</p>
-          </article>
-        </div>
-      </section>
-
-      <section>
-        <div class="sec-head">
-          <h2>Export &amp; Press Checks</h2>
-          <span>Before You Print</span>
-        </div>
-        <div class="grid-2">
-          <article class="cell">
-            <div class="cell-num">FILE 01</div>
-            <h3>Downloadable Print Asset</h3>
-            <p>Export the standalone artwork layer directly so your printer receives the graphic, not a garment mockup screenshot.</p>
-          </article>
-          <article class="cell">
-            <div class="cell-num">FILE 02</div>
-            <h3>Dimensions &amp; Scale Lock</h3>
-            <p>Keep width and height locked against garment chest blocks so small text does not break on press.</p>
-          </article>
-          <article class="cell">
-            <div class="cell-num">FILE 03</div>
-            <h3>Garment Contrast Check</h3>
-            <p>Test dark and light blanks inside <code>designer.html</code> before moving to <code>order.html</code>.</p>
-          </article>
-          <article class="cell">
-            <div class="cell-num">FILE 04</div>
-            <h3>Handoff to Checkout</h3>
-            <p>Carry your garment SKU, size breakdown, and print file reference into <code>payment.html</code>.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="export-bar">
-        <div>
-          <h2>Ready to test a shirt layout?</h2>
-          <p>Drop your artwork into <code>designer.html</code>, download the print file, or move straight to <code>order.html</code>.</p>
-        </div>
-        <a class="btn" href="designer.html">Go to designer.html</a>
+      <div class="sec-head"><h2>Workflow</h2><span class="mono">04 STEPS</span></div>
+      <section class="grid-4">
+        <article class="cell"><div class="mono">01</div><h3>Authenticate</h3><p>Sign in via login.html to open the canvas and preserve session state.</p></article>
+        <article class="cell"><div class="mono">02</div><h3>Place &amp; Scale</h3><p>Drop artwork or type onto front and back panels in designer.html.</p></article>
+        <article class="cell"><div class="mono">03</div><h3>Download Print</h3><p>Export the standalone design file and garment composite before press.</p></article>
+        <article class="cell"><div class="mono">04</div><h3>Settle &amp; Track</h3><p>Pay via payment.html and record the order ID in order.html.</p></article>
       </section>
     </main>
-
     <footer class="foot">
-      <div>MOCK STUDIO // ATHARVA TODKAR</div>
+      <div>Mock Studio // Atharva Todkar</div>
       <div class="foot-links">
-        <a href="designer.html">designer.html</a>
-        <a href="order.html">order.html</a>
-        <a href="payment.html">payment.html</a>
-        <a href="login.html">login.html</a>
-        <a href="https://github.com/codebyatharv/Mock-studio" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="designer.html">Designer</a>
+        <a href="order.html">Order</a>
+        <a href="payment.html">Payment</a>
+        <a href="login.html">Login</a>
       </div>
     </footer>
   </div>
